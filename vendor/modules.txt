@@ -21,7 +21,7 @@ github.com/heathcliff26/promremote/v2/promremote
 # github.com/jedib0t/go-pretty/v6 v6.9.1
 ## explicit; go 1.18
 github.com/jedib0t/go-pretty/v6/text
-# github.com/klauspost/compress v1.20.1
+# github.com/klauspost/compress v1.20.2
 ## explicit; go 1.25
 github.com/klauspost/compress/internal/le
 github.com/klauspost/compress/internal/race
