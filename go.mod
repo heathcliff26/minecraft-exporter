@@ -6,7 +6,7 @@ require (
 	github.com/Tnze/go-mc v1.20.2
 	github.com/hashicorp/go-version v1.9.0
 	github.com/heathcliff26/promremote/v2 v2.0.8
-	github.com/jedib0t/go-pretty/v6 v6.9.1
+	github.com/jedib0t/go-pretty/v6 v6.9.6
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 	go.yaml.in/yaml/v4 v4.0.0
