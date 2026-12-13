@@ -18,7 +18,7 @@ github.com/hashicorp/go-version
 # github.com/heathcliff26/promremote/v2 v2.0.8
 ## explicit; go 1.27.0
 github.com/heathcliff26/promremote/v2/promremote
-# github.com/jedib0t/go-pretty/v6 v6.9.1
+# github.com/jedib0t/go-pretty/v6 v6.9.6
 ## explicit; go 1.18
 github.com/jedib0t/go-pretty/v6/text
 # github.com/klauspost/compress v1.20.2
